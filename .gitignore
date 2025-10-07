@@ -1,3 +1,6 @@
 .env
 /vendor
 /node_modules
+/public/laravolt
+/tests
+/storage
